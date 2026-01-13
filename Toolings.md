@@ -1,9 +1,10 @@
 ## Package Manager
 
-Bun
+[Bun](https://bun.com/)
 
 ## Formater and Linter
-- Biome
+
+[Biome](https://biomejs.dev/)
 
 ## Precommit
 - Husky (with CommitLint)
