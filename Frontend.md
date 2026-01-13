@@ -8,6 +8,14 @@ One notable difference is that the website uses CSS Modules instead of Tailwind 
 
 All of our projects use [React](https://react.dev/), except [Terrier](https://github.com/ScottyLabs/terrier) on Rust...
 
+## Package Manager
+
+[Bun](https://bun.com/)
+
+## Build Tool
+
+[Vite](https://vite.dev/)
+
 ## Styling
 
 [Tailwind CSS](https://tailwindcss.com/) + [Corgi](https://github.com/ScottyLabs/corgi) (ScottyLabs Component Library)
@@ -31,10 +39,6 @@ Keep it simple with `useState` until you prop drilled so much that you are sure 
 ## Environments
 
 Use an [env.ts](https://github.com/search?q=org%3AScottyLabs%20env.ts&type=code) file to validate environment secrets with [Zod](https://zod.dev/).
-
-## Package Manager & Build Tool
-
-[Bun](https://bun.com/)
 
 ## Plugin
 
