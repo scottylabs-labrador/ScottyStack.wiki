@@ -9,4 +9,4 @@ We advocate for a balance between standardization and innovation for our tech st
 
 Furthermore, If a member wish to use a technology not listed in the Wiki, they should be encouraged to do so to expand ScottyLabs knowledge base.
 
-Lastly, we acknowledge that the effort to refactor functional code can be significant. Therefore, if the refactoring effort proved to be too substantial for parts of our projects, they will stay in their existing state. As an example, CMU Maps visualizer has complex state management written in Redux already, so it will remain as is.
+Lastly, we acknowledge that the effort to refactor functional code can be significant. Therefore, if the refactoring effort proved to be too substantial for parts of our projects, they will stay in their existing state.
