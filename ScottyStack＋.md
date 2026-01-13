@@ -13,6 +13,14 @@ If you’d like to use Python in your project, here are some helpful resources:
 
 - [Example server repo in CMU Cal](https://github.com/ScottyLabs/cmucal-backend)
 
+## Rust
+
+If you are a Rust lover, here are some examples:
+
+- [Terrier](https://github.com/ScottyLabs/terrier)
+
+- [O-Quest backend](https://github.com/ScottyLabs/quest/tree/main/backend)
+
 ## Mobile
 
 If you want to build a fully native mobile app, we recommend using React Native with Expo. However, nones of our current tech projects use that approach. 
