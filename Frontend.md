@@ -22,13 +22,13 @@ All of our projects use [React](https://react.dev/), except [Terrier](https://gi
 
 ## State Management
 
-Use Local Storage for states you want to persist across browser sessions, such as themes.
+Use [Local Storage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) for states you want to persist across browser sessions, such as themes.
 
-Use [TanStack search params](https://tanstack.com/router/v1/docs/framework/react/guide/search-params) with Zod 
+Use [TanStack search params](https://tanstack.com/router/v1/docs/framework/react/guide/search-params) with Zod.
 
 ## Environments
 
-Use an [env.ts](https://github.com/search?q=org%3AScottyLabs%20env.ts&type=code) file to validate environment secrets. 
+Use an [env.ts](https://github.com/search?q=org%3AScottyLabs%20env.ts&type=code) file to validate environment secrets with [Zod](https://zod.dev/).
 
 ## Package Manager & Build Tool
 
