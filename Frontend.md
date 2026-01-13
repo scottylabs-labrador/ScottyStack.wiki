@@ -2,7 +2,7 @@
 
 These recommendations apply to building interactive web applications. 
 For how we build websites, see [ScottyLabs website repo](https://github.com/ScottyLabs/scottylabs.org). 
-One notable difference is that the website uses CSS Modules instead of Tailwind CSS to provide easier organization of styles.
+One notable difference is that the website uses CSS Modules instead of Tailwind CSS for better organization of styles.
 
 ## Client
 
