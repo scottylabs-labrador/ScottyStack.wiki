@@ -16,3 +16,7 @@
 ## Monorepo
 
 [Turborepo](https://turborepo.dev/)
+
+## Testing 
+
+[bun test](https://bun.com/docs/test)
