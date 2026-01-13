@@ -2,13 +2,13 @@
 
 [Become a Tech Lead](https://github.com/ScottyLabs/wiki/wiki/Labrador-to-Tech) to gain access to our deployment services!
 
-## Python
+## Python Resources
 
-Example setups:
+- [Python Template](https://github.com/ScottyLabs/python-template)
 
-- https://github.com/ScottyLabs/cmumaps/tree/main/apps/dataflow
+- [Example scripts folder in CMU Maps](https://github.com/ScottyLabs/cmumaps/tree/main/apps/dataflow)
 
-- https://github.com/ScottyLabs/python-template
+- [Example server repo in CMU Cal](https://github.com/ScottyLabs/cmucal-backend)
 
 ## Mobile
 
