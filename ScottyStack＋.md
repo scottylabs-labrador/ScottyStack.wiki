@@ -2,9 +2,12 @@
 
 [Become a Tech Lead](https://github.com/ScottyLabs/wiki/wiki/Labrador-to-Tech) to gain access to our deployment services!
 
-## Python Resources
+## Python
 
-- [Python Template](https://github.com/ScottyLabs/python-template)
+We also use Python in several ScottyLabs projects for a variety of reasons.
+If you’d like to use Python in your project, here are some helpful resources:
+
+- [Python template](https://github.com/ScottyLabs/python-template)
 
 - [Example scripts folder in CMU Maps](https://github.com/ScottyLabs/cmumaps/tree/main/apps/dataflow)
 
