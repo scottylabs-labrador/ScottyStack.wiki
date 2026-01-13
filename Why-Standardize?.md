@@ -5,7 +5,7 @@ ScottyLabs standardizes* its technical stack to:
 
 *Rather than dictating a single option, we present you with multiple recommended options with explanations. Our goal is to empower you to choose the best option for your specific project needs.
 
-In contrast to centralized DevOps tooling, we advocate for a balance between standardization and innovation for our tech stack. This approach allows each projects to maintain its unique distinctions while benefiting from shared expertise.
+We advocate for a balance between standardization and innovation for our tech stack. This approach allows each projects to maintain its unique distinctions while benefiting from shared expertise.
 
 Furthermore, If a member wish to use a technology not listed in the Wiki, they should be encouraged to do so to expand ScottyLabs knowledge base.
 
