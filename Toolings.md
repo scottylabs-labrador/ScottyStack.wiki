@@ -8,7 +8,7 @@
 
 [EditorConfig](https://editorconfig.org/)
 
-[Markdownlint](https://github.com/DavidAnson/markdownlint-cli2)
+[markdownlint](https://github.com/DavidAnson/markdownlint-cli2)
 
 
 ## Pre-Commit
