@@ -2,6 +2,10 @@
 
 [Become a Tech Lead](https://github.com/ScottyLabs/wiki/wiki/Labrador-to-Tech) to gain access to our DevOps services!
 
+## Object Storage
+
+We use [MinIO](https://www.min.io/product/aistor/s3-compatibility) for S3-compatible object storage. 
+
 ## Python
 
 We also use **Python** in several ScottyLabs projects for a variety of reasons.
