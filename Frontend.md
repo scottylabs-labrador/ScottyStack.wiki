@@ -8,10 +8,6 @@ One notable difference is that the website uses CSS Modules instead of Tailwind 
 
 All of our projects use [React](https://react.dev/), except [Terrier](https://github.com/ScottyLabs/terrier) on Rust...
 
-## Package Manager
-
-[Bun](https://bun.com/)
-
 ## Build Tool
 
 [Vite](https://vite.dev/)
