@@ -1,5 +1,3 @@
-# Style Guide
-
 ## Case Styles
 
 ### Typescript
