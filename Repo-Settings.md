@@ -1,6 +1,8 @@
+You would have read access to the links in this page after you become a member of the ScottyLabs GitHub Organization.
+
 ## Branch Protection
 
-[Example rule sets](https://github.com/ScottyLabs/ScottyStack/settings/rules) for protecting main and staging. You should be able have read access after you become a member of the ScottyLabs GitHub Organization.
+[Example rule sets](https://github.com/ScottyLabs/ScottyStack/settings/rules) for protecting main and staging. 
 
 ## Branch Merging
 
@@ -8,3 +10,4 @@ We recommend either "squash merge" or "rebase merge" a branch for a cleaner comm
 
 ## Security
 
+[Example Advanced Security Settings](https://github.com/ScottyLabs/ScottyStack/settings/security_analysis)
