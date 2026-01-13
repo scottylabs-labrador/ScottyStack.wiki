@@ -6,7 +6,7 @@ Update: [client creation](https://github.com/ScottyLabs/governance) can be handl
 
 Update: [server auth code] is in prod in CMU Maps now: https://github.com/ScottyLabs/cmumaps/tree/main/apps/server/src/auth
 
-Backend for Frontend approach OIDC compliant.
+Backend for Frontend approach OIDC compatible.
 
 ### M2M
 
