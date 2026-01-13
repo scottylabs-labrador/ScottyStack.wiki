@@ -34,7 +34,7 @@ Use an [env.ts](https://github.com/search?q=org%3AScottyLabs%20env.ts&type=code)
 
 ## Package Manager & Build Tool
 
-Bun
+[Bun](https://bun.com/)
 
 ## Plugin
 
