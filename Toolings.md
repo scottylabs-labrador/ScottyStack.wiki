@@ -6,8 +6,9 @@
 
 [Biome](https://biomejs.dev/)
 
-## Precommit
-- Husky (with CommitLint)
+## Pre-Commit
+
+[Husky](https://typicode.github.io/husky/) with [commitlint](https://commitlint.js.org/)
 
 ## Setup
 - dev container
