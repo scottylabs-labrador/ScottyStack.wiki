@@ -6,6 +6,11 @@
 
 [Biome](https://biomejs.dev/)
 
+[EditorConfig](https://editorconfig.org/)
+
+[Markdownlint](https://github.com/DavidAnson/markdownlint-cli2)
+
+
 ## Pre-Commit
 
 [Husky](https://typicode.github.io/husky/) with [commitlint](https://commitlint.js.org/)
@@ -13,6 +18,8 @@
 ## Monorepo
 
 [Turborepo](https://turborepo.dev/)
+
+[Syncpack](https://jamiemason.github.io/syncpack/)
 
 ## Testing 
 
