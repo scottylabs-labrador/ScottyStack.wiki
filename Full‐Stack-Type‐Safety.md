@@ -5,8 +5,14 @@ In the backend, we generate OpenAPI specification with [TSOA](https://tsoa-commu
 In the frontend, we use [openapi-react-query](https://www.npmjs.com/package/openapi-react-query) to generate a 
 fully type-safe fetch client based on that spec.
 
-## A word about tRPC
+## About tRPC
 
-tRPC is good for bootstrapping/proof of concepts but breaks down when you do anything complex. For example, for code organization, all the functionality will live in the routers and it becomes an unmaintainable mess. Sub route is not enough.
+[tRPC](https://trpc.io/) is good for bootstrapping and proof of concepts, but breaks down when you do anything complex. For example, for code organization, all the functionality will live in the routers and it becomes an unmaintainable mess. Sub route is not enough.
 
 Also since you couple your frontend and backend together, it'll basically be impossible for any other frontend to interact with that backend. tRPC is not for public or shared APIs but for a enclosed system where you fully control and are the only user of that api.
+
+For ScottyLabs projects, we would like to promote collaboration between projects with easily sharable APIs, which is why we went with the 
+TSOA approach. For example, you can easily generate a fully type-safe fetch client for the CMU Maps API in your project with the following command:
+```zsh
+bunx openapi-typescript https://api.maps.scottylabs.org/openapi -o swagger.d.ts
+```
