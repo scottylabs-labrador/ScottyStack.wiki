@@ -24,7 +24,9 @@ All of our projects use [React](https://react.dev/), except [Terrier](https://gi
 
 Use [Local Storage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) for states you want to persist across browser sessions, such as themes.
 
-Use [TanStack search params](https://tanstack.com/router/v1/docs/framework/react/guide/search-params) with Zod.
+Use [TanStack search params](https://tanstack.com/router/v1/docs/framework/react/guide/search-params) with [Zod adaptor](https://tanstack.com/router/v1/docs/framework/react/guide/search-params#zod) for storing states you want to persists on a browser refresh.
+
+Keep it simple with `useState` until you prop drilled so much that you are sure you need a state library: [Zustand](https://zustand-demo.pmnd.rs/)
 
 ## Environments
 
