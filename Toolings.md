@@ -21,3 +21,7 @@
 ## Development Environment
 
 [Dev Containers](https://code.visualstudio.com/docs/devcontainers/tutorial)
+
+## CI/CD
+
+[GitHub Workflows](https://docs.github.com/en/actions/concepts/workflows-and-actions/workflows)
