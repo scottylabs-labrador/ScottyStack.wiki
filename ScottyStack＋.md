@@ -1,6 +1,7 @@
 ## Deployment
 
-[Become a Tech Lead](https://github.com/ScottyLabs/wiki/wiki/Labrador-to-Tech) to gain access to our deployment services!
+[Become a Tech Lead](https://github.com/ScottyLabs/wiki/wiki/Labrador-to-Tech) to gain access to our other services! 
+(including deployment, S3-compatible object storage, and monitoring)
 
 ## Python
 
