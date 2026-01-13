@@ -22,6 +22,13 @@ TanStack Query: [an example using TanStack Query with TanStack Router](https://t
 
 ## State Management
 
+Use Local Storage for states you want to persist across browser sessions, such as themes.
+
+Use [TanStack search params](https://tanstack.com/router/v1/docs/framework/react/guide/search-params) with Zod 
+
+## Environments
+
+Use an [env.ts](https://github.com/search?q=org%3AScottyLabs%20env.ts&type=code) file to validate environment secrets. 
 
 ## Package Manager & Build Tool
 
