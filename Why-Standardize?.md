@@ -1,4 +1,4 @@
-ScottyLabs also standardizes* its technical stack to:
+ScottyLabs standardizes* its technical stack to:
 
 - Provide clear guidance on what tech stacks are recommended and supported in ScottyLabs.
 - Reduce fragmentation across projects to make it easier to manage as a committee and for members to work across projects.
