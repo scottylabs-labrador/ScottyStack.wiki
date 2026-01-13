@@ -16,6 +16,10 @@
 
 **Fields**: camelCase
 
+### GitHub Branch Name
+
+username/feature-name
+
 ### Everything Else
 
-**kebab-case**: (github-branch-name, image-name, folder-name)
+**kebab-case**: (image-name, folder-name)
