@@ -10,10 +10,13 @@
 
 [markdownlint](https://github.com/DavidAnson/markdownlint-cli2)
 
-
 ## Pre-Commit
 
 [Husky](https://typicode.github.io/husky/) with [commitlint](https://commitlint.js.org/)
+
+## CI/CD
+
+[GitHub Workflows](https://docs.github.com/en/actions/concepts/workflows-and-actions/workflows)
 
 ## Monorepo
 
@@ -28,7 +31,3 @@
 ## Development Environment
 
 [Dev Containers](https://code.visualstudio.com/docs/devcontainers/tutorial)
-
-## CI/CD
-
-[GitHub Workflows](https://docs.github.com/en/actions/concepts/workflows-and-actions/workflows)
