@@ -1,6 +1,8 @@
 ## Web App vs Website
 
-These recommendations are for an interactive web application. See [ScottyLabs website repo](https://github.com/ScottyLabs/scottylabs.org) for how we build websites. One notable difference is that it uses CSS Modules for easier organization of CSS for animations. 
+These recommendations apply to building interactive web applications. 
+For how we build websites, see [ScottyLabs website repo](https://github.com/ScottyLabs/scottylabs.org). 
+One notable difference is that the website uses CSS Modules instead of Tailwind CSS to provide easier organization of styles.
 
 ## Client
 
@@ -8,9 +10,7 @@ All of our projects use React, except [Terrier](https://github.com/ScottyLabs/te
 
 ## Styling
 
-TailwindCSS + [Corgi](https://github.com/ScottyLabs/corgi) (ScottyLabs Component Library)
-
-Note: 
+Tailwind CSS + [Corgi](https://github.com/ScottyLabs/corgi) (ScottyLabs Component Library)
 
 ## Routing
 
