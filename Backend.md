@@ -1,6 +1,6 @@
 ## Framework
 
-[Express](https://expressjs.com/) + [TSOA](https://tsoa-community.github.io/docs/introduction.html)
+[Express](https://expressjs.com/) + [TSOA](https://tsoa-community.github.io/docs)
 
 ## API Documentation
 
