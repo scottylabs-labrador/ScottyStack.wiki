@@ -2,7 +2,7 @@ You would have read access to the links in this page after you become a member o
 
 ## Branch Protection
 
-[Example rule sets](https://github.com/ScottyLabs/ScottyStack/settings/rules) for protecting main and staging. 
+[Example rule sets](https://github.com/ScottyLabs/ScottyStack/settings/rules) for protecting main and staging
 
 ## Branch Merging
 
