@@ -6,19 +6,19 @@ One notable difference is that the website uses CSS Modules instead of Tailwind 
 
 ## Client
 
-All of our projects use React, except [Terrier](https://github.com/ScottyLabs/terrier) on Rust...
+All of our projects use [React](https://react.dev/), except [Terrier](https://github.com/ScottyLabs/terrier) on Rust...
 
 ## Styling
 
-Tailwind CSS + [Corgi](https://github.com/ScottyLabs/corgi) (ScottyLabs Component Library)
+[Tailwind CSS](https://tailwindcss.com/) + [Corgi](https://github.com/ScottyLabs/corgi) (ScottyLabs Component Library)
 
 ## Routing
 
-TanStack Router
+[TanStack Router](https://tanstack.com/router)
 
 ## Data Fetching
 
-TanStack Query: [an example using TanStack Query with TanStack Router](https://tanstack.com/router/latest/docs/framework/react/guide/external-data-loading#a-more-realistic-example-using-tanstack-query)
+[TanStack Query](https://tanstack.com/query): [an example using TanStack Query with TanStack Router](https://tanstack.com/router/latest/docs/framework/react/guide/external-data-loading#a-more-realistic-example-using-tanstack-query)
 
 ## State Management
 
