@@ -18,7 +18,7 @@ TanStack Router
 
 ## Data Fetching
 
-Tanstack Query: https://tanstack.com/router/latest/docs/framework/react/guide/external-data-loading#a-more-realistic-example-using-tanstack-query
+TanStack Query: [an example using TanStack Query with TanStack Router](https://tanstack.com/router/latest/docs/framework/react/guide/external-data-loading#a-more-realistic-example-using-tanstack-query)
 
 ## State Management
 
