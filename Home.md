@@ -9,4 +9,6 @@ ScottyStack defines and documents the standardized* technical stack used across 
 
 ## Our Philosophy
 
-We advocate for a balance between standardization and innovation for our tech stack. This approach allows each projects to maintain its unique distinctions while benefiting from shared expertise. Furthermore, If a member wish to use a technology not listed in the Wiki, they should be encouraged to do so to expand ScottyLabs knowledge base. Lastly, we acknowledge that the effort to refactor functional code can be significant. Therefore, if the refactoring effort proved to be too substantial for parts of our projects, they will stay in their existing state.
+We advocate for a balance between standardization and innovation for our tech stack. This approach allows each projects to maintain its unique distinctions while benefiting from shared expertise. Furthermore, If a member wish to use a technology not listed in the Wiki, they should be encouraged to do so to expand ScottyLabs knowledge base. 
+
+Lastly, we acknowledge that the effort to refactor functional code can be significant. Therefore, if the refactoring effort proved to be too substantial for parts of our projects, they will stay in their existing state.
