@@ -10,9 +10,6 @@
 
 [Husky](https://typicode.github.io/husky/) with [commitlint](https://commitlint.js.org/)
 
-## Setup
-- dev container
-
 ## Monorepo
 
 [Turborepo](https://turborepo.dev/)
@@ -20,3 +17,7 @@
 ## Testing 
 
 [bun test](https://bun.com/docs/test)
+
+## Development Environment
+
+[Dev Containers](https://code.visualstudio.com/docs/devcontainers/tutorial)
