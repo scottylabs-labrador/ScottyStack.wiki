@@ -5,7 +5,7 @@
 ## Object Storage
 
 We use [MinIO](https://www.min.io/product/aistor/s3-compatibility) for S3-compatible object storage. 
-You will receive the access keys by adding your team in [Governance](https://github.com/ScottyLabs/governance).
+*Coming soon: you will receive the access keys by adding your team in [Governance](https://github.com/ScottyLabs/governance).*
 
 ## Python
 
