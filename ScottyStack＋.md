@@ -5,7 +5,7 @@
 ## Object Storage
 
 We use [MinIO](https://www.min.io/product/aistor/s3-compatibility) for S3-compatible object storage. 
-We are adding automatic MinIO sync support in the [infrastructure repo](https://github.com/scottyLabs/infrastructure), 
+We are adding automatic MinIO permission support in the [infrastructure repo](https://github.com/scottyLabs/infrastructure), 
 but for now just Slack any current contributor in 
 [Tech Leadership](https://github.com/ScottyLabs/governance/blob/main/teams/leadership.toml)
 if you need to use MinIO.
