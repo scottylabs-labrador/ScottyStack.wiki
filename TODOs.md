@@ -1,6 +1,5 @@
 - [ ] Examples of API documentation in Backend
 - [ ] Auth (wait until auth v5 is stable in graph.scottylabs.org)
-  - BetterAuth
   - chore(init): bun init server
   - chore(init): set up Express server
   - chore(init): add TSOA to express server
