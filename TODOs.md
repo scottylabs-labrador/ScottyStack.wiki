@@ -6,7 +6,7 @@
   - chore(init): add TSOA to express server
   - chore(auth): add auth
 
-- Add Drizzle after test in 17-356
+- [ ] Add Drizzle after test in 17-356
 
 - [ ] const or function consider router hoisting issue
 - [ ] React component extension style guide from https://github.com/orgs/ScottyLabs/projects/11/views/8?pane=issue&itemId=148876096&issue=ScottyLabs%7Ccmumaps%7C226
