@@ -13,6 +13,6 @@ We advocate for a balance between standardization and innovation for our tech st
 
 Lastly, we acknowledge that the effort to refactor functional code can be significant. Therefore, if the refactoring effort proved to be too substantial for parts of our projects, they will stay in their existing state.
 
-## Beyond TypeScript
+## Language Focus
 
 This wiki primarily focuses on TypeScript-based technology stacks. If you wish to use a different language, see [ScottyStack+](https://github.com/ScottyLabs/ScottyStack/wiki/ScottyStack%EF%BC%8B).
