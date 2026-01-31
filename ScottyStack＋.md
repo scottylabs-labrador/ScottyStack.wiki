@@ -44,4 +44,4 @@ ScottyLabs will help you distribute your apps on both [App Store](https://www.no
 
 ## Project Board
 
-https://github.com/orgs/ScottyLabs/projects/14
+[Template](https://github.com/orgs/ScottyLabs/projects/14)
