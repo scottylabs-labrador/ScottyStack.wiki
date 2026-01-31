@@ -15,4 +15,4 @@ Lastly, we acknowledge that the effort to refactor functional code can be signif
 
 ## Language Focus
 
-This wiki primarily focuses on TypeScript-based technology stacks. If you wish to use a different language, see [ScottyStack+](https://github.com/ScottyLabs/ScottyStack/wiki/ScottyStack%EF%BC%8B).
+This wiki focuses on TypeScript-based tech stack. If you wish to use a different language, see [ScottyStack+](https://github.com/ScottyLabs/ScottyStack/wiki/ScottyStack%EF%BC%8B).
