@@ -1,3 +1,7 @@
+## Example
+
+https://api.stack.scottylabs.org/swagger
+
 ## Debugging Resouces
 
 Versatile approach currently being used: https://github.com/scottie1984/swagger-ui-express/issues/114#issuecomment-566022730
