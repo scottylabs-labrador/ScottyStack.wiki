@@ -15,5 +15,5 @@ At ScottyLabs, we aim to promote collaboration and interoperability between proj
 This is why we use the TSOA approach described in this Wiki, which allows you to easily generate a fully type-safe fetch 
 client in your project. For example, you can generate one for the CMU Maps API with the following command:
 ```zsh
-bunx openapi-typescript https://api.maps.scottylabs.org/openapi -o swagger.d.ts
+bunx openapi-typescript https://api.stack.scottylabs.org/openapi.json -o swagger.d.ts
 ```
