@@ -1,3 +1,4 @@
+- [ ] Document Auth
 - [ ] Document Swagger page accordingly
 - [ ] Add Drizzle after test in 17-356
 - [ ] const or function consider router hoisting issue
