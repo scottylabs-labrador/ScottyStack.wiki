@@ -19,12 +19,7 @@
 5. Install recommended extensions. You can view them by opening the command palette and 
    run the command `Extensions: Show Recommended Extensions`.
 
-6. Visit the respective README files to start developing!
-   - Web: [apps/web/README.md](apps/web/README.md)
-   - Visualizer: [apps/visualizer/README.md](apps/visualizer/README.md)
-   - Server: [apps/server/README.md](apps/server/README.md)
-   - Data: [apps/dataflow/README.md](apps/dataflow/README.md)
-   - Scripts: [scripts/README.md](scripts/README.md)
+6. Visit the README files in the corresponding folder to start developing!
 
 ## Troubleshooting
 
