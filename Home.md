@@ -1,6 +1,6 @@
 ## Welcome to the ScottyStack Wiki! 
 
-ScottyStack defines and documents the standardized* technical stack used across ScottyLabs projects to
+ScottyStack (ScottyLabs Tech Stack) defines and documents the standardized* technical stack used across ScottyLabs projects to
 
 - Provide clear guidance on what tech stacks are recommended and supported in ScottyLabs.
 - Reduce fragmentation across projects to make it easier to manage as a committee and for members to work across projects.
