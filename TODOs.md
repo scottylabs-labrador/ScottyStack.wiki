@@ -1,5 +1,5 @@
 - [ ] Document Auth
-- [ ] Document Swagger page accordingly
+- [ ] Document Swagger page accordingly (merge to Backend)
 - [ ] Add Drizzle
 - [ ] const or function consider router hoisting issue
 - [ ] React component extension style guide from https://github.com/orgs/ScottyLabs/projects/11/views/8?pane=issue&itemId=148876096&issue=ScottyLabs%7Ccmumaps%7C226
