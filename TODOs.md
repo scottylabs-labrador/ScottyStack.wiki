@@ -1,4 +1,5 @@
 - [ ] Document Auth
+- [ ] Document intended usages
 - [ ] Document Swagger page accordingly (merge to Backend)
 - [ ] Add Drizzle
 - [ ] const or function consider router hoisting issue
