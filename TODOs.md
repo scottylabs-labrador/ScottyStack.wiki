@@ -1,3 +1,4 @@
+- [ ] Update dependencies
 - [ ] Document Auth
 - [ ] Document intended usages
 - [ ] Document Swagger page accordingly (merge to Backend)
