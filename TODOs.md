@@ -1,7 +1,7 @@
 - [ ] Update ScottyStack vs scottystack
 - [ ] Update dependencies
 - [ ] Document Auth
-- [ ] Document intended usages
+- [ ] Document intended usages (template)
 - [ ] Document Swagger page accordingly (merge to Backend)
 - [ ] Add Drizzle
   - https://github.com/Yuxiang-Huang/org-graph/commit/fc7263b5a9475938984ced2de40b6a9971bddc61
