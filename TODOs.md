@@ -1,3 +1,4 @@
+- [ ] Update ScottyStack vs scottystack
 - [ ] Update dependencies
 - [ ] Document Auth
 - [ ] Document intended usages
