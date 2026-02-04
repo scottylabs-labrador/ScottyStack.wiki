@@ -10,7 +10,7 @@
    git submodule update --init --recursive --remote
    ```
 
-3. If you are building with ScottyStack as a template, you would want to rename all instances of `ScottyStack` to your preferred project 
+3. If you are building with ScottyStack as a template, you would want to rename all instances of "ScottyStack" to your preferred project 
    name. Using the "Match Case" option provides granular control: replace `ScottyStack` with the public‑facing project name and `scottystack` 
    with the codebase name.
 
