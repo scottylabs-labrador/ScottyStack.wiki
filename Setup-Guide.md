@@ -10,16 +10,20 @@
    git submodule update --init --recursive --remote
    ```
 
-3. Click on the `Reopen in Container` button that pops up in the bottom left corner of the VS Code window.
+3. If you are building with ScottyStack as a template, you would want to rename all instances of `ScottyStack` to your preferred project 
+   name. Using the "Match Case" option provides granular control: replace ScottyStack with the public‑facing project name and `scottystack` 
+   with the codebase name.
+
+4. Click on the `Reopen in Container` button that pops up in the bottom left corner of the VS Code window.
 
    - Or open the command palette and run the command `Dev Containers: Reopen in Container`.
 
-4. Wait for the container to start. It may take a few minutes to install dependencies and run post create script.
+5. Wait for the container to start. It may take a few minutes to install dependencies and run post create script.
 
-5. Install recommended extensions. You can view them by opening the command palette and 
+6. Install recommended extensions. You can view them by opening the command palette and 
    run the command `Extensions: Show Recommended Extensions`.
 
-6. Visit the README files in the corresponding folder to start developing!
+7. Visit the README files in the corresponding folder to start developing!
 
 ## Troubleshooting
 
@@ -47,7 +51,7 @@ If you see "port in use" error, use `lsof -i :<PORT>` to find the process using 
 
 **Prerequisites**: [Docker](https://docs.docker.com/get-docker/) and [Homebrew](https://brew.sh/).
 
-Replace step 3 and 4 in Dev Container Setup with:
+Replace step 4 and 5 in Dev Container Setup with:
 
 1. `docker compose -f .devcontainer/docker-compose.yml up -d`
 
