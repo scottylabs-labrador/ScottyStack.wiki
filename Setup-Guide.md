@@ -13,6 +13,7 @@
 3. If you are building with ScottyStack as a template, you would want to rename all instances of "ScottyStack" to your preferred project 
    name. Using the "Match Case" option provides granular control: replace `ScottyStack` with the public‑facing project name and `scottystack` 
    with the codebase name.
+   - You might also want to exclude `*.md` files to prevent links within them from breaking.
 
 4. Click on the `Reopen in Container` button that pops up in the bottom left corner of the VS Code window.
 
