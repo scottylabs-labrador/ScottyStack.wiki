@@ -8,7 +8,7 @@
 
 **.ts files names**: `camelCase`
 
-**functions**: prefer function declarations over const. (To enable hoisting, as required by TanStack Router)
+**functions**: use `function` declarations instead of `const`, to enable hoisting as required by TanStack Router.
 
 ## JSON
 
