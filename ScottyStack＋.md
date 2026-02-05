@@ -11,25 +11,6 @@ but for now just Slack any current contributor in
 [Tech Leadership](https://github.com/ScottyLabs/governance/blob/main/teams/leadership.toml)
 if you need to use MinIO.
 
-## Python
-
-We also use **Python** in several ScottyLabs projects for a variety of reasons.
-If you’d like to use Python in your project, here are some helpful resources:
-
-- [Python template](https://github.com/ScottyLabs/python-template)
-
-- [Example scripts folder in CMU Maps](https://github.com/ScottyLabs/cmumaps/tree/main/apps/dataflow)
-
-- [Example server repo in CMU Cal](https://github.com/ScottyLabs/cmucal-backend)
-
-## Rust
-
-If you are a Rust lover, here are some examples:
-
-- [Terrier](https://github.com/ScottyLabs/terrier)
-
-- [O-Quest backend](https://github.com/ScottyLabs/quest/tree/main/backend)
-
 ## Mobile
 
 If you want to build a fully native mobile app, we recommend using React Native with Expo. However, nones of our current tech projects use that approach. 
