@@ -1,6 +1,6 @@
-## DevOps
+## Project Board
 
-[Become a Tech Lead](https://github.com/ScottyLabs/wiki/wiki/Labrador-to-Tech) to gain access to our DevOps services!
+[Template](https://github.com/orgs/ScottyLabs/projects/14)
 
 ## Object Storage
 
@@ -10,6 +10,10 @@ We are currently adding automatic MinIO permission support in the [infrastructur
 but for now just Slack any current contributor in 
 [Tech Leadership](https://github.com/ScottyLabs/governance/blob/main/teams/leadership.toml)
 if you need to use MinIO.
+
+## DevOps
+
+[Become a Tech Lead](https://github.com/ScottyLabs/wiki/wiki/Labrador-to-Tech) to gain access to our DevOps services!
 
 ## Mobile
 
@@ -22,7 +26,3 @@ The closest example is CMU Maps, which uses [PWA Builder](https://www.pwabuilder
 ### Distribution
 
 ScottyLabs will help you distribute your apps on both [App Store](https://www.notion.so/wiki-scottylabs/Apple-Developer-23696192554c806397bfc9c612533e8d) and [Google Play](https://www.notion.so/wiki-scottylabs/Google-Play-2e296192554c8050bbb2c7733b071b06). 
-
-## Project Board
-
-[Template](https://github.com/orgs/ScottyLabs/projects/14)
