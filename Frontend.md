@@ -14,7 +14,10 @@ One notable difference is that the website uses CSS Modules instead of Tailwind 
 
 ## Styling
 
-[Tailwind CSS](https://tailwindcss.com/) + [Corgi](https://github.com/ScottyLabs/corgi) (ScottyLabs Component Library)
+[Tailwind CSS](https://tailwindcss.com/) + [Shadcn](https://ui.shadcn.com/)
+
+Use [Corgi](https://github.com/ScottyLabs/corgi) (ScottyLabs Component Library) instead of Shadcn components
+when the Figma uses the [ScottyLab UI Kit](https://www.figma.com/design/TlYR1IqgGhRDXHyKJ1LHQs/ScottyLabs-UI-Kit).
 
 ## Routing
 
