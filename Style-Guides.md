@@ -2,13 +2,13 @@
 
 **variableNames/functionName**: `camelCase`
 
-**Constants**: `SCREAM_CASE`
+**constants**: `SCREAM_CASE`
 
 **.tsx file names**: `PascalCase`
 
 **.ts files names**: `camelCase`
 
-**Functions**: prefer function declarations over const. (To enable hoisting, as required by TanStack Router)
+**functions**: prefer function declarations over const. (To enable hoisting, as required by TanStack Router)
 
 ## JSON
 
