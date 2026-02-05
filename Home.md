@@ -15,4 +15,25 @@ Lastly, we acknowledge that the effort to refactor functional code can be signif
 
 ## Language Focus
 
-This wiki focuses on TypeScript-based tech stack. If you wish to use a different language, see [ScottyStack+](https://github.com/ScottyLabs/ScottyStack/wiki/ScottyStack%EF%BC%8B).
+## Typescript
+
+This wiki focuses on TypeScript-based tech stack.
+
+## Python
+
+We also use **Python** in several ScottyLabs projects for a variety of reasons.
+If you’d like to use Python in your project, here are some helpful resources:
+
+- [Python template](https://github.com/ScottyLabs/python-template)
+
+- [Example scripts folder in CMU Maps](https://github.com/ScottyLabs/cmumaps/tree/main/apps/dataflow)
+
+- [Example server repo in CMU Cal](https://github.com/ScottyLabs/cmucal-backend)
+
+## Rust
+
+If you are a Rust lover, here are some examples:
+
+- [Terrier](https://github.com/ScottyLabs/terrier)
+
+- [O-Quest backend](https://github.com/ScottyLabs/quest/tree/main/backend)
