@@ -21,7 +21,7 @@ This wiki focuses on TypeScript-based tech stack.
 
 ### Python
 
-We also use **Python** in several ScottyLabs projects for a variety of reasons.
+We also use Python in several ScottyLabs projects for a variety of reasons.
 If you’d like to use Python in your project, here are some helpful resources:
 
 - [Python template](https://github.com/ScottyLabs/python-template)
