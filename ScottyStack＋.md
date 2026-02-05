@@ -2,6 +2,9 @@
 
 [Template](https://github.com/orgs/ScottyLabs/projects/14)
 
+ScottyLabs Issue Types:
+<img width="949" height="613" alt="image" src="https://github.com/user-attachments/assets/c2278029-0969-4d45-97a3-feacdce8b1ac" />
+
 ## Object Storage
 
 We use [MinIO](https://www.min.io/product/aistor/s3-compatibility) for S3-compatible object storage. 
