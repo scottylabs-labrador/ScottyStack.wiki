@@ -1,3 +1,7 @@
+## Use ScottyStack as a template
+
+https://github.com/new?template_name=ScottyStack&template_owner=ScottyLabs
+
 ## Dev Container Setup
 
 **Prerequisites**: [Docker](https://docs.docker.com/get-docker/) and [Dev Containers Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers).
