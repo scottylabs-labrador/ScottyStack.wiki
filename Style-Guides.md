@@ -1,6 +1,4 @@
-## Case Styles
-
-### Typescript
+## Typescript
 
 **variableNames/functionName**: `camelCase`
 
@@ -12,16 +10,16 @@
 
 **Functions**: prefer function declarations over const. (To enable hoisting, as required by TanStack Router)
 
-### JSON
+## JSON
 
 **File names**: `kebab-case`
 
 **Fields**: `camelCase`
 
-### GitHub Branch Name
+## GitHub Branch Name
 
 `username/feature-name`
 
-### Everything Else
+## Everything Else
 
 **kebab-case**: (`image-name`, `folder-name`)
