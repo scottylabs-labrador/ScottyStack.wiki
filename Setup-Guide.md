@@ -40,6 +40,14 @@ If you want to clone with https instead of ssh, see this [Stack Overflow post](h
 
 Check if the Docker Desktop version is up to date.
 
+### Port in Use Error
+
+If you see "port in use" error, use `lsof -i :<PORT>` to find the process using that port and kill it with `kill -9 <PID>`.
+
+### Windows
+
+The dev container using Docker should mostly work on Windows, but we will add more tips here as we gather more data from Windows setups.
+
 ### Post Create Script Failure
 
 If the post create command in dev container fails, you can manually run the post create script in the container by running the following command in the root directory:
@@ -47,10 +55,6 @@ If the post create command in dev container fails, you can manually run the post
 ```zsh
 ./.devcontainer/post-create.sh
 ```
-
-### Port in Use Error
-
-If you see "port in use" error, use `lsof -i :<PORT>` to find the process using that port and kill it with `kill -9 <PID>`.
 
 ## Script Setup
 
