@@ -10,6 +10,8 @@
 
 **.ts files names**: `camelCase`
 
+**Functions**: prefer function declarations over const. (To enable hoisting, as required by TanStack Router)
+
 ### JSON
 
 **File names**: `kebab-case`
