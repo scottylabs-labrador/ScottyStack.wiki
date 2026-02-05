@@ -9,8 +9,8 @@
 **.ts files names**: `camelCase`
 
 **functions**: use `function` declarations instead of `const`. 
-- This is to enable hoisting, as required by TanStack Router. 
-- Can't be enforced until the `func-style` rule is implemented in Biome, see this [GitHub issue](https://github.com/biomejs/biome/discussions/3).
+- This enables function [hoisting](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting), which is required by TanStack Router.
+- This style cannot be enforced until Biome implements the `func-style` rule. See this [GitHub issue](https://github.com/biomejs/biome/discussions/3) and this [Github discussion](https://github.com/biomejs/biome/discussions/8216).
 
 ## JSON
 
