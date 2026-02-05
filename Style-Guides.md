@@ -12,9 +12,9 @@
 
 ## JSON
 
-**File names**: `kebab-case`
+**file names**: `kebab-case`
 
-**Fields**: `camelCase`
+**fields**: `camelCase`
 
 ## GitHub Branch Name
 
