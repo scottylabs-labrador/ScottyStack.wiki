@@ -1,3 +1,5 @@
+- [ ] Use https://biomejs.dev/linter/domains/#react-activation
+
 - [ ] Use [neverthrow](https://github.com/supermacro/neverthrow) for server errors and document
 
 - [ ] Add Drizzle
