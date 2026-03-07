@@ -4,9 +4,11 @@
 
 ## API Documentation
 
-- `api-endpoint/swagger` should serve the interactive [Swagger UI](https://swagger.io/tools/swagger-ui/)
+- `api-endpoint/swagger` serves the interactive [Swagger UI](https://swagger.io/tools/swagger-ui/)
+  - E.g: https://api.stack.scottylabs.org/swagger
 
-- `api-endpoint/openapi` should serve the [OpenAPI JSON specificication](https://swagger.io/specification/)
+- `api-endpoint/openapi.json` should serve the [OpenAPI JSON specificication](https://swagger.io/specification/)
+  - E.g: https://api.stack.scottylabs.org/openapi.json
 
 *Examples coming soon..*
 
