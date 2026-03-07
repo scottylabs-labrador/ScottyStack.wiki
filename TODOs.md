@@ -4,7 +4,7 @@
 
 - [ ] Document
   - Auth 
-  - Migrate Clerk vs Keycloak from Notion
+  - Migrate Clerk vs Keycloak and other docs from Notion
   - M2M
 
 - [ ] PostHog logging (frontend and backend)
