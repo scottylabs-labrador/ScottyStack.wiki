@@ -1,0 +1,1 @@
+Use Wiki on GitHub for collocation and easiness
