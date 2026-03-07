@@ -1,9 +1,7 @@
 - [ ] Use [neverthrow](https://github.com/supermacro/neverthrow) for server errors and document
 
-- [ ] Add Drizzle
-  - https://github.com/Yuxiang-Huang/org-graph/commit/fc7263b5a9475938984ced2de40b6a9971bddc61
-  - Document how to DB migrate (SSH into prod machine)
-  - db migrate command in post-create.sh
+- [ ] Document how to DB migrate (SSH into prod machine)
+
 - [ ] Add ABAC: https://www.youtube.com/watch?v=5GG-VUvruzE
 
 - [ ] Document Auth
