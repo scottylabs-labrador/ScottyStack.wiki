@@ -4,11 +4,13 @@
 
 ## API Documentation
 
-- `api-endpoint/swagger` serves the interactive [Swagger UI](https://swagger.io/tools/swagger-ui/)
-  - E.g: https://api.stack.scottylabs.org/swagger
+- https://api.stack.scottylabs.org/swagger serves the interactive [Swagger UI](https://swagger.io/tools/swagger-ui/)
+  
+- https://api.stack.scottylabs.org/openapi.json serves the [OpenAPI JSON specificication](https://swagger.io/specification/)
 
-- `api-endpoint/openapi.json` serves the [OpenAPI JSON specificication](https://swagger.io/specification/)
-  - E.g: https://api.stack.scottylabs.org/openapi.json
+## Error Handling
+
+[neverthrow](https://github.com/supermacro/neverthrow)
 
 ## Database Provider
 
