@@ -3,11 +3,12 @@
   - React component extension style guide from https://github.com/orgs/ScottyLabs/projects/11/views/8?pane=issue&itemId=148876096&issue=ScottyLabs%7Ccmumaps%7C226
 
 - [ ] Document
-  - Auth 
+  - Auth (including M2m)
   - Migrate Clerk vs Keycloak and other docs from Notion
-  - M2M
+  - Observability: PostHog + Sentry + Grafana 
 
-- [ ] PostHog logging (frontend and backend)
+- [ ] Observability
+  - PostHog user tracking in frontend
 
 - [ ] Add rationales as needed
 - [ ] [AGENTS.md](http://agents.md/) -> document in Tooling
