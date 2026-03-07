@@ -20,7 +20,6 @@
 
 ### Rationale
 
-[Prisma](https://www.prisma.io/) is also a good choice. In fact, [CMU Maps]
-(https://github.com/ScottyLabs/cmumaps/tree/main/apps/server/prisma) still uses it. 
+[Prisma](https://www.prisma.io/) is also a good choice. In fact, [CMU Maps](https://github.com/ScottyLabs/cmumaps/tree/main/apps/server/prisma) still uses it. 
 However, we prefer Drizzle because it is simple and very similar to SQL (which is good for you). 
 By the way, if you use Prisma, remember to copy over their binary engine in your [Dockerfile](https://github.com/ScottyLabs/cmumaps/blob/main/apps/server/Dockerfile#L42)...
