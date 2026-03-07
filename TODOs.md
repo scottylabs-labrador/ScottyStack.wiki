@@ -1,8 +1,9 @@
-- [ ] Use [neverthrow](https://github.com/supermacro/neverthrow) for server errors and document
-
 - [ ] Add ABAC: https://www.youtube.com/watch?v=5GG-VUvruzE
 
+- [ ] Style Guide from https://github.com/ScottyLabs/ScottyStack/commit/bc93a865fdf2a523df05c1b88b17130ff45837e8
+
 - [ ] Document Auth
+
 - [ ] Document Swagger page (merge to Backend)
 
 - [ ] PostHog logging (frontend and backend)
