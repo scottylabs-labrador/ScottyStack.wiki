@@ -1,5 +1,3 @@
-- [ ] Use https://biomejs.dev/linter/domains/#react-activation
-
 - [ ] Use [neverthrow](https://github.com/supermacro/neverthrow) for server errors and document
 
 - [ ] Add Drizzle
@@ -8,7 +6,6 @@
   - db migrate command in post-create.sh
 - [ ] Add ABAC: https://www.youtube.com/watch?v=5GG-VUvruzE
 
-- [ ] Update dependencies
 - [ ] Document Auth
 - [ ] Document Swagger page (merge to Backend)
 
