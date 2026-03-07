@@ -10,8 +10,6 @@
 - `api-endpoint/openapi.json` serves the [OpenAPI JSON specificication](https://swagger.io/specification/)
   - E.g: https://api.stack.scottylabs.org/openapi.json
 
-*Examples coming soon..*
-
 ## Database Provider
 
 [PostgreSQL](https://www.postgresql.org/)
