@@ -6,10 +6,11 @@
   - Migrate Clerk vs Keycloak and other docs from Notion
   - Observability: PostHog + Sentry + Grafana 
   - Setup guide (devcontainer and local)
-
-- [ ] Add rationales as needed
+  - DB migrate rational (https://12factor.net/ and https://codeberg.org/ScottyLabs/terrier/src/branch/main/rfcs/0001-core-architecture-tech-stack.md)
 
 - [ ] [AGENTS.md](http://agents.md/) -> document in Tooling
+
+- [ ] Add rationales as needed
 
 - [ ] Refactor code
 
