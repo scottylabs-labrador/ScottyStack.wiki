@@ -11,6 +11,8 @@
 
 - [ ] [AGENTS.md](http://agents.md/) -> document in Tooling
 
+- [ ] Refactor code
+
 <details>
   <summary>Improve Formatting with some toggles </summary>
 
