@@ -7,7 +7,9 @@
   - Observability: PostHog + Sentry + Grafana 
   - Setup guide (devcontainer and local)
   - DB migrate rational (https://12factor.net/ and https://codeberg.org/ScottyLabs/terrier/src/branch/main/rfcs/0001-core-architecture-tech-stack.md)
-  - ScottyStack+: emailing: resend + React Email
+  - ScottyStack+: 
+    - Emailing: resend + React Email
+    - Forms: https://tanstack.com/form/ or https://react-hook-form.com/
 
 - [ ] [AGENTS.md](http://agents.md/) -> document in Tooling
 
