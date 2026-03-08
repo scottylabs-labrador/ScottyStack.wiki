@@ -6,6 +6,7 @@
   - Auth (including M2M and ABAC)
   - Migrate Clerk vs Keycloak and other docs from Notion
   - Observability: PostHog + Sentry + Grafana 
+  - Setup guide
 
 - [ ] Observability
   - PostHog user tracking in frontend
