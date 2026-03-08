@@ -13,6 +13,9 @@
 - [ ] Add rationales as needed
 - [ ] [AGENTS.md](http://agents.md/) -> document in Tooling
 
+- [ ] Permission: migrate to ABAC in package `access-control`
+    - https://www.youtube.com/watch?v=5GG-VUvruzE&t=24m18s
+
 <details>
   <summary>Improve Formatting with some toggles </summary>
 
