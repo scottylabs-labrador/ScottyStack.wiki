@@ -8,10 +8,8 @@
   - Observability: PostHog + Sentry + Grafana 
   - Setup guide
 
-- [ ] Observability
-  - PostHog user tracking in frontend
-
 - [ ] Add rationales as needed
+
 - [ ] [AGENTS.md](http://agents.md/) -> document in Tooling
 
 <details>
