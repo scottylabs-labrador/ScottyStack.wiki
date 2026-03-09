@@ -11,6 +11,7 @@
   - ScottyStack+: 
     - Emailing: resend + React Email
     - Forms: https://tanstack.com/form/ or https://react-hook-form.com/
+    - Deployment guide on Railway. Count number of clicks. Also secrets sync secrets.
 
 - [ ] [AGENTS.md](http://agents.md/) -> document in Tooling
 
