@@ -8,9 +8,9 @@
 ### **Steps**
 
 1. Navigate to https://vercel.com. Press “Log In”.
-2. Use the email in the Vault (a).
-3. Check forwarded email (b) for the Vercel Login code. 
-4. Use the TOTP in the Vault (a).
+2. Use the email in the Vault (prerequisite 1).
+3. Check forwarded email (prerequisite 2) for the Vercel Login code. 
+4. Use the TOTP in the Vault (prerequisite 1).
 
 ## Railway Login
 
@@ -22,9 +22,9 @@
 ### **Steps**
 
 1. Navigate to https://railway.com. Press “Sign In” and use “Log in using email”.
-2. Use the email in the Vault (a).
-3. Check forwarded email (b) for the Railway Login code. 
-4. Use the TOTP in the Vault (a).
+2. Use the email in the Vault (prerequisite 1).
+3. Check forwarded email (prerequisite 2) for the Railway Login code. 
+4. Use the TOTP in the Vault (prerequisite 1).
 
 ## DB Migration
 
