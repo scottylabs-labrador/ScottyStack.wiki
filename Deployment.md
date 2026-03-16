@@ -7,7 +7,7 @@
 
 ### **Steps**
 
-1. Navigate to https://vercel.com/. Press “Log In”.
+1. Navigate to https://vercel.com. Press “Log In”.
 2. Use the email in the Vault (a).
 3. Check forwarded email (b) for the Vercel Login code. 
 4. Use the TOTP in the Vault (a).
@@ -21,7 +21,7 @@
 
 ### **Steps**
 
-1. Navigate to https://railway.com/. Press “Sign In” and use “Log in using email”.
+1. Navigate to https://railway.com. Press “Sign In” and use “Log in using email”.
 2. Use the email in the Vault (a).
 3. Check forwarded email (b) for the Railway Login code. 
 4. Use the TOTP in the Vault (a).
