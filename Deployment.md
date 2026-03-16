@@ -2,7 +2,7 @@
 
 ### **Prerequisite**
 
-1. Make sure you have access to this [[Vault item](https://vault.scottylabs.org/#/vault?itemId=9cc883d0-1eb7-45cf-b245-b2c10e07cb3e&action=view).
+1. Make sure you have access to this [Vault item](https://vault.scottylabs.org/#/vault?itemId=9cc883d0-1eb7-45cf-b245-b2c10e07cb3e&action=view).
 2. Make sure you are in this [Google Group](https://groups.google.com/a/andrew.cmu.edu/g/sl-ops/members).
 
 ### **Steps**
