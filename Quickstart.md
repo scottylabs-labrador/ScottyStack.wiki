@@ -26,12 +26,6 @@ with the codebase name.
 
 ## Troubleshooting
 
-### Git submodule
-
-If you want to clone with https instead of ssh, see this [Stack Overflow post](https://stackoverflow.com/questions/66536953/git-can-you-clone-via-https-even-if-ssh-style-gitgithub-is-used).
-
-Optionally you can also just directly clone [secrets sync scripts](https://github.com/ScottyLabs/secrets-sync-scripts/tree/main) to the correct directory.
-
 ### Dev Container Installation Issues
 
 Check if the Docker Desktop version is up to date.
