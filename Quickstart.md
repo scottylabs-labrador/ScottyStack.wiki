@@ -4,8 +4,7 @@ https://github.com/new?template_name=ScottyStack&template_owner=ScottyLabs
 
 You would want to rename all instances of "ScottyStack" to your preferred project 
 name. Using the "Match Case" option provides granular control: replace `ScottyStack` with the public‑facing project name and `scottystack` 
-with the codebase name.
-- You might also want to exclude `*.md` files to prevent links within them from breaking.
+with the codebase name. You would also want to exclude `*.md` files to prevent links within them from breaking.
 
 ## Dev Container Setup Guide
 
