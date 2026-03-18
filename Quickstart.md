@@ -2,33 +2,27 @@
 
 https://github.com/new?template_name=ScottyStack&template_owner=ScottyLabs
 
+You would want to rename all instances of "ScottyStack" to your preferred project 
+name. Using the "Match Case" option provides granular control: replace `ScottyStack` with the public‑facing project name and `scottystack` 
+with the codebase name.
+- You might also want to exclude `*.md` files to prevent links within them from breaking.
+
 ## Dev Container Setup Guide
 
 **Prerequisites**: [Docker](https://docs.docker.com/get-docker/) and [Dev Containers Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers).
 
 1. Clone and open the repository locally in VS Code (or any other IDE that supports Dev Containers).
 
-2. Initialize the git submodule with the following command:
-
-   ```
-   git submodule update --init --recursive --remote
-   ```
-
-3. If you are building with ScottyStack as a template, you would want to rename all instances of "ScottyStack" to your preferred project 
-   name. Using the "Match Case" option provides granular control: replace `ScottyStack` with the public‑facing project name and `scottystack` 
-   with the codebase name.
-   - You might also want to exclude `*.md` files to prevent links within them from breaking.
-
-4. Click on the `Reopen in Container` button that pops up in the bottom left corner of the VS Code window.
+2. Click on the `Reopen in Container` button that pops up in the bottom left corner of the VS Code window.
 
    - Or open the command palette and run the command `Dev Containers: Reopen in Container`.
 
-5. Wait for the container to start. It may take a few minutes to install dependencies and run post create script.
+3. Wait for the container to start. It may take a few minutes to install dependencies and run post create script.
 
-6. Install recommended extensions. You can view them by opening the command palette and 
+4. Install recommended extensions. You can view them by opening the command palette and 
    run the command `Extensions: Show Recommended Extensions`.
 
-7. Visit the README files in the corresponding folder to start developing!
+5. Visit the README files in the corresponding folder to start developing!
 
 ## Troubleshooting
 
