@@ -14,7 +14,7 @@ Use [Railway Storage Buckets](https://docs.railway.com/storage-buckets) for S3-c
 
 Use [SSR](https://tanstack.com/router/latest/docs/how-to/deploy-to-production) for better SEO. 
 
-Talk to Outreach.
+Talk to ScottyLabs Outreach committee.
 
 ## Mobile
 
