@@ -1,5 +1,4 @@
 - [ ] Document
-  - Auth (including M2M and ABAC)
   - Migrate Clerk vs Keycloak and other docs from Notion
   - Observability: PostHog + Sentry
     - Sentry frontend for complex client side logic
@@ -40,9 +39,13 @@
 - Dev container
     - Port forwarding
 
+## Auth 
+
 - Permission v2
     - Store role in db table
     - db folder → permissions folder
     - Private field
     - Can’t make a post private
     - Dashboard redirect
+
+- Document Auth (including M2M and ABAC)
