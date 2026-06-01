@@ -45,3 +45,10 @@
     - Dashboard redirect
 
 - Document Auth (including M2M and ABAC)
+
+- The current new version of auth should be using Keycloak. 
+
+- Client creation handled by Governance. 
+
+- Backend for Frontend approach OIDC compatible.
+
