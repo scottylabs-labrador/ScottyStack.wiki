@@ -18,9 +18,3 @@
 - [ ] Add rationales as needed
 
 - [ ] Refactor code
-
-<details>
-  <summary>Improve Formatting with some toggles </summary>
-
-  aba aba
-</details>
