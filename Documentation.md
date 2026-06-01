@@ -1,6 +1,6 @@
 ## Project Board
 
-[Template](https://github.com/orgs/ScottyLabs/projects/14)
+[GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects) (Kanban)
 
 ## Wiki
 
