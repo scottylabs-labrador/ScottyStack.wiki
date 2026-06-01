@@ -2,18 +2,19 @@
 
 [Template](https://github.com/orgs/ScottyLabs/projects/14)
 
-[ScottyLabs Issue Types](https://github.com/organizations/ScottyLabs/settings/issue-types)
+## Emailing 
+
+[resend](https://resend.com/) + [React Email](https://react.email/)
 
 ## Object Storage
 
-We use [RustFS](https://rustfs.com/) for S3-compatible object storage. 
+Use [Railway Storage Buckets](https://docs.railway.com/storage-buckets) for S3-compatible object storage. 
 
-Slack any current contributor in [Tech Leadership](https://github.com/ScottyLabs/governance/blob/main/teams/leadership.toml)
-if you need S3.
+## Marketing
 
-## DevOps
+Use [SSR](https://tanstack.com/router/latest/docs/how-to/deploy-to-production) for better SEO. 
 
-[Become a Tech Lead](https://github.com/ScottyLabs/wiki/wiki/Labrador-to-Tech) to gain access to our DevOps services!
+Talk to Outreach.
 
 ## Mobile
 
