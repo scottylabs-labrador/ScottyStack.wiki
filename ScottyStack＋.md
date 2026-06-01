@@ -4,7 +4,7 @@ Use [Railway Storage Buckets](https://docs.railway.com/storage-buckets) for S3-c
 
 ## Emailing
 
-[resend](https://resend.com/) + [React Email](https://react.email/)
+[Resend](https://resend.com/) + [React Email](https://react.email/)
 
 ## Project Board
 
