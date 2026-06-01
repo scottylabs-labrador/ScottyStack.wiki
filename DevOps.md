@@ -12,3 +12,11 @@ SSH into Railway server and run
 bun i drizzle-kit drizzle-orm pg 
 bun x drizzle-kit migrate
 ```
+
+## User Analytics 
+
+[PostHog](https://posthog.com/)
+
+## Error Logging
+
+[Sentry](https://sentry.io/)
