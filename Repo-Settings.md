@@ -1,4 +1,4 @@
-You would have read access to the links in this page after you become a member of the ScottyLabs GitHub Organization.
+You would have read access to the links in this page after you become a member of the [ScottyLabs GitHub Organization](https://github.com/ScottyLabs).
 
 ## Branch Protection
 
