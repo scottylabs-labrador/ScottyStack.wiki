@@ -1,5 +1,5 @@
 - [ ] Document
-  - Auth (including M2M and ABAC and the chronicle v5)
+  - Auth (including M2M and ABAC)
   - Migrate Clerk vs Keycloak and other docs from Notion
   - Observability: PostHog + Sentry + Grafana 
     - Sentry frontend for complex client side logic
