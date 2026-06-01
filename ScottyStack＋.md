@@ -2,6 +2,10 @@
 
 Use [Railway Storage Buckets](https://docs.railway.com/storage-buckets) for S3-compatible object storage. 
 
+## Cron Jobs
+
+Use [Railway Cron Jobs](https://docs.railway.com/cron-jobs).
+
 ## Emailing
 
 [Resend](https://resend.com/) + [React Email](https://react.email/)
