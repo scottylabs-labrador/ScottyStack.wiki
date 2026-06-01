@@ -14,11 +14,14 @@ Talk to ScottyLabs Outreach committee.
 
 ## Mobile
 
-If you want to build a fully native mobile app, we recommend using React Native with Expo. However, nones of our current tech projects use that approach. 
+If you want to build a fully native mobile app, we recommend using React Native with Expo. 
+However, none of our project have successfully published with that approach yet...
 
 ### PWA
 
-The closest example is CMU Maps, which uses [PWA Builder](https://www.pwabuilder.com/) to wrap a web application inside an app container. To prepare your app for distribution, open your project in Xcode and navigate to Product -> Archive...
+Use [PWA Builder](https://www.pwabuilder.com/) to wrap a web application inside an app container. 
+
+**IOS**: To prepare your app for distribution, open your project in Xcode and navigate to Product -> Archive...
 
 ### Distribution
 
