@@ -35,6 +35,10 @@ Use [TanStack search params](https://tanstack.com/router/v1/docs/framework/react
 
 Keep it simple with `useState` until you prop drilled so much that you are sure you need a state library: [Zustand](https://zustand-demo.pmnd.rs/)
 
+## Forms
+
+[Tanstack Form](https://tanstack.com/form/)
+
 ## Environments
 
 Use an [env.ts](https://github.com/search?q=org%3AScottyLabs%20env.ts&type=code) file to validate environment secrets with [Zod](https://zod.dev/).
