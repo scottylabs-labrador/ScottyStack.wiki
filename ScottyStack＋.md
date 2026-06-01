@@ -25,4 +25,4 @@ Use [PWA Builder](https://www.pwabuilder.com/) to wrap a web application inside 
 
 ### Distribution
 
-ScottyLabs will help you distribute your apps on both [App Store](https://www.notion.so/wiki-scottylabs/Apple-Developer-23696192554c806397bfc9c612533e8d) and [Google Play](https://www.notion.so/wiki-scottylabs/Google-Play-2e296192554c8050bbb2c7733b071b06). 
+ScottyLabs will help you distribute your apps on both App Store and Google Play.
