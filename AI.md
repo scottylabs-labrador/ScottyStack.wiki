@@ -4,7 +4,7 @@
 
 ## AI Credits for Users
 
-https://openrouter.ai/
+[OpenRouter](https://openrouter.ai/)
 
 ## AI Credits for Developers
 
