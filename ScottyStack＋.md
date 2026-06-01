@@ -18,6 +18,10 @@ Alternatives (allows to use PR for edits and more advance features):
 - [Docusaurus](https://docusaurus.io/)
 - [Astro Docs](https://docs.astro.build/en/getting-started/).
 
+## Diagraming 
+
+[Mermaid](https://www.mermaidchart.com/play)
+
 ## Marketing
 
 Use [SSR](https://tanstack.com/router/latest/docs/how-to/deploy-to-production) for better SEO. 
