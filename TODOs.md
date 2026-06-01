@@ -1,7 +1,7 @@
 - [ ] Document
   - Auth (including M2M and ABAC)
   - Migrate Clerk vs Keycloak and other docs from Notion
-  - Observability: PostHog + Sentry + Grafana 
+  - Observability: PostHog + Sentry
     - Sentry frontend for complex client side logic
   - Setup guide (devcontainer and local)
   - DB migrate rational (https://12factor.net/ and https://codeberg.org/ScottyLabs/terrier/src/branch/main/rfcs/0001-core-architecture-tech-stack.md)
