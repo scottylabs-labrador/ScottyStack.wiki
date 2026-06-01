@@ -21,7 +21,9 @@ However, none of our project have successfully published with that approach yet.
 
 Use [PWA Builder](https://www.pwabuilder.com/) to wrap a web application inside an app container. 
 
-**IOS**: To prepare your app for distribution, open your project in Xcode and navigate to Product -> Archive...
+**IOS**: To prepare your app for distribution, open your project in Xcode and navigate to Product -> Archive (WIP)
+
+**Android**: WIP
 
 ### Distribution
 
