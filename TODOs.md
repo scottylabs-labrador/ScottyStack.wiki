@@ -1,19 +1,12 @@
-- [ ] Document
-  - Migrate Clerk vs Keycloak and other docs from Notion
+## Documentation
 
-- [ ] Add rationales as needed
+- Migrate Clerk vs Keycloak and other docs from Notion
 
-- [ ] Make a demo branch and make default branch small for template use
+- Add rationales as needed
+
+## Backend
 
 - [ ] Switch from Hono to Express (document memory usage change)
-
-- [ ] Bun ci
-
-- [ ] Review "Set up guide and quick start"
-
-- [ ] Project board
-- [ ] Wiki vs Website
-
 
 ## Frontend 
 
@@ -29,7 +22,12 @@
 
 - Cache docker layer
 
+- [ ] Bun ci
+
 - [ ]  Bun run check uses quality and test
+
+- [ ] Make a demo branch and make default branch small for template use
+
 
 ## AI
 
