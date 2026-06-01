@@ -1,14 +1,18 @@
+## Object Storage
+
+Use [Railway Storage Buckets](https://docs.railway.com/storage-buckets) for S3-compatible object storage. 
+
+## Emailing
+
+[resend](https://resend.com/) + [React Email](https://react.email/)
+
 ## Project Board
 
 [Template](https://github.com/orgs/ScottyLabs/projects/14)
 
-## Emailing 
+## Documentation
 
-[resend](https://resend.com/) + [React Email](https://react.email/)
-
-## Object Storage
-
-Use [Railway Storage Buckets](https://docs.railway.com/storage-buckets) for S3-compatible object storage. 
+[GitHub Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
 
 ## Marketing
 
