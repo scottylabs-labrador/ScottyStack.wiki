@@ -52,3 +52,5 @@
 
 - Backend for Frontend approach OIDC compatible.
 
+- Reference Notion wiki: https://www.notion.so/wiki-scottylabs/Auth-22496192554c80a5907eca01c477483d
+
