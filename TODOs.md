@@ -1,6 +1,3 @@
-- [ ] Style Guide
-  - https://github.com/ScottyLabs/ScottyStack/commit/bc93a865fdf2a523df05c1b88b17130ff45837e8
-
 - [ ] Document
   - Auth (including M2M and ABAC and the chronicle v5)
   - Migrate Clerk vs Keycloak and other docs from Notion
@@ -13,7 +10,7 @@
     - Forms: https://tanstack.com/form/ or https://react-hook-form.com/
     - Deployment guide on Railway. Count number of clicks. Also secrets sync secrets.
 
-- [ ] [AGENTS.md](http://agents.md/) -> document in Tooling
+- [ ] [AGENTS.md](http://agents.md/) (including style guide) -> document in Tooling
 
 - [ ] Add rationales as needed
 
