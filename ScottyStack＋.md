@@ -10,6 +10,13 @@ Use [Railway Cron Jobs](https://docs.railway.com/cron-jobs).
 
 [Resend](https://resend.com/) + [React Email](https://react.email/)
 
+## Docker Cache
+
+https://docs.railway.com/builds/dockerfiles#cache-mounts.
+
+Note: Railway requires a hardcoded service UUID in mount IDs, so template users would need per-service setup. 
+That complexity isn't worth the extra speed for beginner users.
+
 ## Marketing
 
 Use [SSR](https://tanstack.com/router/latest/docs/how-to/deploy-to-production) for better SEO. 
