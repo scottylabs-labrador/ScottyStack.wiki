@@ -6,7 +6,7 @@ ScottyStack (ScottyLabs Labrador Tech Stack) defines and documents the recommend
 
 ScottyStack differs from the tech stack used by the Tech committee in several ways. For example, it does **not** use Rust for backend development. These choices are intended to make the stack more approachable for beginners. 
 
-ScottyStack is also modular, so feel welcomed to swap in any technology not listed here when they are appropriate for your project.
+ScottyStack is also modular, so feel free to swap in any technology not listed here when they are appropriate for your project.
 
 Labrador committee supports only the third-party services listed in this wiki to avoid the overhead of maintaining and sharing numerous accounts. You may use additional third-party services, but you will be responsible for creating, managing, and paying for any associated accounts.
 
