@@ -12,28 +12,3 @@ Labrador committee supports only the third-party services listed in this wiki to
 
 **Note**: If you move from Labrador to Tech, you will be required to transition your project to the Tech committee’s tech stack.
 See https://github.com/scottylabs-labrador/wiki/wiki/Labrador-to-Tech for more details.
-
-## Language Focus
-
-### Typescript
-
-This wiki focuses on TypeScript-based tech stack.
-
-### Python
-
-We also use Python in several ScottyLabs projects for a variety of reasons.
-If you’d like to use Python in your project, here are some helpful resources:
-
-- [Python template](https://github.com/ScottyLabs/python-template)
-
-- [Example scripts folder in CMU Maps](https://github.com/ScottyLabs/cmumaps/tree/main/apps/dataflow)
-
-- [Example server repo in CMU Cal](https://github.com/ScottyLabs/cmucal-backend)
-
-### Rust
-
-If you are a Rust lover, here are some examples:
-
-- [Terrier](https://github.com/ScottyLabs/terrier)
-
-- [O-Quest backend](https://github.com/ScottyLabs/quest/tree/main/backend)
