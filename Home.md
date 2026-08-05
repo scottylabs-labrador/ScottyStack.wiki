@@ -1,19 +1,13 @@
 ## Welcome to the ScottyStack Wiki! 
 
-ScottyStack (ScottyLabs Tech Stack) defines and documents the standardized* technical stack used across ScottyLabs projects to
+ScottyStack (ScottyLabs Labrador Tech Stack) defines and documents the recommended technologies for projects in the Labrador committee.
 
-- Provide clear guidance on what tech stacks are recommended and supported in ScottyLabs.
-- Reduce fragmentation across projects to make it easier to manage as a committee and for members to work across projects.
+It differs from the tech stack used by the Tech committee in several ways. For example, Labrador does **not** use Rust for backend development. These choices are intended to make the stack more approachable for beginners.
 
-*Rather than dictating a single option, we present you with multiple recommended options with explanations. Our goal is to empower you to choose the best option for your specific project needs.
+Labrador supports only the third-party services listed in this wiki to avoid the overhead of maintaining and sharing numerous accounts. You may use additional third-party services, but you will be responsible for creating, managing, and paying for any associated accounts.
 
-## Our Philosophy
-
-We advocate for a balance between standardization and innovation for our tech stack. This approach allows each projects to maintain its unique distinctions while benefiting from shared expertise. Furthermore, If a member wish to use a technology not listed in the Wiki, they should be encouraged to do so to expand ScottyLabs knowledge base. 
-
-For a scalable and distributed Tech/Labrador committee, each project is free to make their own tech stack decision (as long as it is documented).
-
-Lastly, we acknowledge that the effort to refactor functional code can be significant. Therefore, if the refactoring effort proved to be too substantial for parts of our projects, they will stay in their existing state.
+**Note**: If you move from Labrador to Tech, you will be required to transition your project to the Tech committee’s tech stack.
+See https://github.com/scottylabs-labrador/wiki/wiki/Labrador-to-Tech for more details.
 
 ## Language Focus
 
