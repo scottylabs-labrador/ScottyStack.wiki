@@ -1,3 +1,11 @@
+## Context
+
+https://agents.md/
+
+## Skills
+
+https://www.aihero.dev/ in https://github.com/scottylabs-labrador/ScottyStack/tree/main/.cursor/skills
+
 ## Code Review
 
 [CodeRabbit](https://app.coderabbit.ai/)
