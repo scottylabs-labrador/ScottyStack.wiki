@@ -3,7 +3,7 @@
 We use [Railway](https://railway.com/) for hosting services. 
 Request per team basis to be added to a Railway project.
 
-_Tip: lower your cost by enabling [serverless](https://docs.railway.com/deployments/serverless)_
+_**Tip**: lower your cost by enabling [serverless](https://docs.railway.com/deployments/serverless)_
 
 ## DB Migration
 
