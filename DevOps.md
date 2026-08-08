@@ -2,11 +2,8 @@
 
 We use [Railway](https://railway.com/) for hosting services. 
 Request per team basis to be added to a Railway project.
-Each team has a quota of $x/month, where x is to be defined for 2026-2027.
 
-Tips: 
-* lower your cost by enabling [serverless](https://docs.railway.com/deployments/serverless)
-* use [PR preview deployment](https://docs.railway.com/guides/preview-deployments-with-pr-environments) at a cost
+_Tip: lower your cost by enabling [serverless](https://docs.railway.com/deployments/serverless)_
 
 ## DB Migration
 
