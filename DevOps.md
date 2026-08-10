@@ -30,4 +30,4 @@ Onboard in [Cloudflare.com](https://dash.cloudflare.com/f8b0a968c44462e7f9128ad4
 
 Add to [Google Search Console](https://search.google.com/search-console) of [ops@scottylabs.org](mailto:ops@scottylabs.org).
 
-_**Tip**: If you run out of budget, you may use a CNAME of ScottyLabs (i.e. https://maps.scottylabs.org/) for free!_
+_**Tip**: If you run out of budget, you may use a CNAME of scottylabs.org (i.e. https://maps.scottylabs.org/) for free!_
