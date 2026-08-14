@@ -57,8 +57,6 @@ Replace step 4 and 5 in Dev Container Setup with:
 
 1. `docker compose -f .devcontainer/docker-compose.yml up -d`
 
-   - The ports forwarding needs to be defined
-
    - Environment variables such as DATABASE_URL needs to be changed. 
      - E.g. `DATABASE_URL="postgresql://postgres:donotuseinprod@localhost:5432/scottystack"`
 
