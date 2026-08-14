@@ -60,6 +60,6 @@ Replace step 4 and 5 in Dev Container Setup with:
    - The ports forwarding needs to be defined
 
    - Environment variables such as DATABASE_URL needs to be changed. 
-     - `DATABASE_URL="postgresql://postgres:donotuseinprod@localhost:5432/cmumaps"` ?
+     - E.g. `DATABASE_URL="postgresql://postgres:donotuseinprod@localhost:5432/scottystack"`
 
 2. Run `.devcontainer/post-create.sh`
