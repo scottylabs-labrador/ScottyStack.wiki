@@ -9,3 +9,19 @@ After registering in [Goldador](https://scottylabs-labrador.github.io/goldador/)
 OAuth 2.0 + [CASL](https://casl.js.org/v7/en/)
 
 **Reference**: https://www.youtube.com/watch?v=gL3BJ8_5Jz8
+
+## M2M
+
+For machine to machine auth (e.g. a web scraper script that populates the database through server API):
+
+```
+TOKEN_URL = "https://idp.scottylabs.org/realms/labrador/protocol/openid-connect/token"
+
+data = {
+    "grant_type": "client_credentials",
+    "client_id": self.auth_client_id,
+    "client_secret": self.auth_client_secret,
+}
+
+response = requests.post(self.TOKEN_URL, data=data, timeout=self.TIMEOUT)
+```
