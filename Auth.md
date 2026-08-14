@@ -24,4 +24,11 @@ data = {
 }
 
 response = requests.post(self.TOKEN_URL, data=data, timeout=self.TIMEOUT)
+
+token_data = response.json()
+access_token = token_data.get("access_token")
+
+...
+headers={"Authorization": f"Bearer {access_token}"},
+...
 ```
