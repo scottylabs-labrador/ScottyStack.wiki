@@ -2,7 +2,7 @@
 
 OpenID Connect. 
 
-You can access the OIDC ID and secret for your project at `https://bao.scottylabs.org/ui/vault/secrets/labrador/list/<project-slug>/generated/` after registering in [Goldador](https://scottylabs-labrador.github.io/goldador/).  
+After registering in [Goldador](https://scottylabs-labrador.github.io/goldador/), you will be able to access the OIDC ID and secret for your project at `https://bao.scottylabs.org/ui/vault/secrets/labrador/list/<project-slug>/generated/` 
 
 ## Authorization 
 
