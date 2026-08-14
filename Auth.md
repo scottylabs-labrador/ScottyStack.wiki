@@ -23,7 +23,7 @@ data = {
     "client_secret": self.auth_client_secret,
 }
 
-response = requests.post(self.TOKEN_URL, data=data, timeout=self.TIMEOUT)
+response = requests.post(TOKEN_URL, data=data, timeout=self.TIMEOUT)
 
 token_data = response.json()
 access_token = token_data.get("access_token")
