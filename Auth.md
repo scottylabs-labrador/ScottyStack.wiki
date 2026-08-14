@@ -8,6 +8,4 @@ After registering in [Goldador](https://scottylabs-labrador.github.io/goldador/)
 
 OAuth 2.0 + [CASL](https://casl.js.org/v7/en/)
 
-## Access Control
-
-https://www.youtube.com/watch?v=gL3BJ8_5Jz8
+**Reference**: https://www.youtube.com/watch?v=gL3BJ8_5Jz8
