@@ -7,9 +7,11 @@ _**Tip**: lower your cost by enabling [serverless](https://docs.railway.com/depl
 
 ## DB Migration
 
-To be beginner friendly, we run database migration as a [Railway pre-deploy command](https://docs.railway.com/deployments/pre-deploy-command#:~:text=database%20migrations). However, following the 12th factor of the [The Twelve Factors](https://12factor.net/) methodology, migrations should ideally run as a separate, one-off process.
+To be beginner friendly, we run database migration as a [Railway pre-deploy command](https://docs.railway.com/deployments/pre-deploy-command#:~:text=database%20migrations). 
 
-You can achieve that by SSH into Railway server and run 
+_**Note**: if you enabled serverless, the pre-deploy might failed while waiting for the database to start up. In that case, simply redeploy would fix the issue._
+
+However, following the 12th factor of the [The Twelve Factors](https://12factor.net/) methodology, migrations should ideally run as a separate, one-off process. You can achieve that by SSH into Railway server and run 
 
 ```
 bun i drizzle-kit drizzle-orm pg 
