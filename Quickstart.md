@@ -45,10 +45,6 @@ If the post create command in dev container fails, you can manually run the post
 ./.devcontainer/post-create.sh
 ```
 
-### Unknown Network Issue
-
-Run the frontend with [-host flag](https://vite.dev/config/server-options#server-host)
-
 ## Script Setup Guide
 
 **Prerequisites**: [Docker](https://docs.docker.com/get-docker/) and [Homebrew](https://brew.sh/).
