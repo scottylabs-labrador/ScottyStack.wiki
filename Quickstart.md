@@ -1,6 +1,8 @@
 ## Use ScottyStack as a template
 
-https://github.com/new?template_name=ScottyStack&template_owner=ScottyLabs
+https://github.com/new?template_name=ScottyStack&template_owner=scottylabs-labrador
+
+_The `demo` branch includes more example code used by https://stack.scottylabs.org._
 
 You would want to rename all instances of "ScottyStack" to your preferred project 
 name. Using the "Match Case" option provides granular control: replace `ScottyStack` with the public‑facing project name and `scottystack` 
