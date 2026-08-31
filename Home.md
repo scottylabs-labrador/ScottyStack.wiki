@@ -8,7 +8,7 @@ ScottyStack differs from the tech stack used by the Tech committee in several wa
 
 ScottyStack is also modular, so feel free to use any technology not listed here when they are appropriate for your project.
 
-Labrador committee supports only the third-party services listed in this wiki to avoid the overhead of maintaining and sharing numerous accounts. You may use additional third-party services, but you will be responsible for creating, managing, and paying for any associated accounts.
+Labrador committee supports only the [third-party services](https://github.com/scottylabs-labrador/ScottyStack/wiki/DevOps) listed in this wiki to avoid the overhead of maintaining and sharing numerous accounts. You may use additional third-party services, but you will be responsible for creating, managing, and paying for any associated accounts.
 
 **Note**: If you move from Labrador to Tech, you will be required to transition your project to the Tech committee’s tech stack.
 See https://github.com/scottylabs-labrador/wiki/wiki/Labrador-to-Tech for more details.
