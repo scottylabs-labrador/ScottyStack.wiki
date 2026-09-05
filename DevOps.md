@@ -8,6 +8,7 @@ _**Tip**: lower your cost by enabling [serverless](https://docs.railway.com/depl
 
 ## Example Secrets
 
+```
 DATABASE_URL="$${{Postgres.DATABASE_URL}}"
 AUTH_ISSUER="https://idp.scottylabs.org/realms/labrador"
 AUTH_JWKS_URI="https://idp.scottylabs.org/realms/labrador/protocol/openid-connect/certs"
@@ -21,6 +22,7 @@ SERVER_URL=
 # See https://github.com/scottylabs-labrador/ScottyStack/wiki/Auth
 AUTH_CLIENT_ID=
 AUTH_CLIENT_SECRET=
+```
 
 ## DB Migration
 
