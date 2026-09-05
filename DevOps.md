@@ -2,6 +2,7 @@
 
 We use [Railway](https://railway.com/) for hosting services. 
 Request per team basis to be added to a Railway project.
+Use [Railway IaC](https://docs.railway.com/infrastructure-as-code).
 
 _**Tip**: lower your cost by enabling [serverless](https://docs.railway.com/deployments/serverless)_
 
