@@ -2,27 +2,8 @@
 
 We use [Railway](https://railway.com/) for hosting services. 
 Request per team basis to be added to a Railway project.
-Use [Railway IaC](https://docs.railway.com/infrastructure-as-code).
 
-_**Tip**: lower your cost by enabling [serverless](https://docs.railway.com/deployments/serverless)_
-
-## Example Secrets
-
-```
-DATABASE_URL="$${{Postgres.DATABASE_URL}}"
-AUTH_ISSUER="https://idp.scottylabs.org/realms/labrador"
-AUTH_JWKS_URI="https://idp.scottylabs.org/realms/labrador/protocol/openid-connect/certs"
-
-ADMIN_GROUP="{slug}-admins"
-SENTRY_DSN= # Need to be requested
-BETTER_AUTH_URL= # frontend url
-ALLOWED_ORIGINS_REGEX= # frontend url
-SERVER_URL= 
-
-# See https://github.com/scottylabs-labrador/ScottyStack/wiki/Auth
-AUTH_CLIENT_ID=
-AUTH_CLIENT_SECRET=
-```
+Use [Railway IaC](https://docs.railway.com/infrastructure-as-code). [Repo template setup](https://github.com/scottylabs-labrador/ScottyStack/blob/main/.railway/README.md).
 
 ## DB Migration
 
