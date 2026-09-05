@@ -6,6 +6,22 @@ Use [Railway IaC](https://docs.railway.com/infrastructure-as-code).
 
 _**Tip**: lower your cost by enabling [serverless](https://docs.railway.com/deployments/serverless)_
 
+## Example Secrets
+
+DATABASE_URL="$${{Postgres.DATABASE_URL}}"
+AUTH_ISSUER="https://idp.scottylabs.org/realms/labrador"
+AUTH_JWKS_URI="https://idp.scottylabs.org/realms/labrador/protocol/openid-connect/certs"
+
+ADMIN_GROUP="{slug}-admins"
+SENTRY_DSN= # Need to be requested
+BETTER_AUTH_URL= # frontend url
+ALLOWED_ORIGINS_REGEX= # frontend url
+SERVER_URL= 
+
+# See https://github.com/scottylabs-labrador/ScottyStack/wiki/Auth
+AUTH_CLIENT_ID=
+AUTH_CLIENT_SECRET=
+
 ## DB Migration
 
 To be beginner friendly, we run database migration as a [Railway pre-deploy command](https://docs.railway.com/deployments/pre-deploy-command#:~:text=database%20migrations). 
