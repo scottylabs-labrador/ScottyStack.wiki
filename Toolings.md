@@ -4,7 +4,9 @@
 
 ## Formater and Linter
 
-[Biome](https://biomejs.dev/)
+[OxLint](https://oxc.rs/docs/guide/usage/linter.html)
+
+[Oxfmt](https://oxc.rs/docs/guide/usage/formatter.html)
 
 [EditorConfig](https://editorconfig.org/)
 
