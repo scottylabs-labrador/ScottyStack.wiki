@@ -12,3 +12,12 @@ Labrador committee supports only the [third-party services](https://github.com/s
 
 **Note**: If you move from Labrador to Tech, you will be required to transition your project to the Tech committee’s tech stack.
 See https://github.com/scottylabs-labrador/wiki/wiki/Labrador-to-Tech for more details.
+
+## Marketing Video
+
+Play out loud in public at your own cost!
+
+https://github.com/user-attachments/assets/066cb1e0-8a3a-4812-8b6a-8ca765512d23
+
+
+
