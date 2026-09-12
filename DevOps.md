@@ -22,6 +22,8 @@ bun x drizzle-kit migrate
 
 [PostHog](https://posthog.com/)
 
+See https://github.com/scottylabs-labrador/wiki/wiki/Product-Strategy for more details.
+
 ## Error Logging
 
 [Sentry](https://sentry.io/)
