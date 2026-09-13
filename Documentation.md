@@ -33,3 +33,7 @@ Examples:
 ### Figma
 
 https://figma.com. Useful for low-fidelity and hi-fidelity UI designs.
+
+### Contribution
+
+Your repository should include both a README and a CONTRIBUTING.md file to document your project and guide contributors. We recommend using a dual license under MIT and Apache 2.0, promoting open collaboration.
