@@ -1,4 +1,4 @@
-https://youtu.be/lMqBaOAAArk
+The following link is the video tutorial for ScottyStack: https://youtu.be/lMqBaOAAArk.
 
 ## Transcript
 
