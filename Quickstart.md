@@ -32,6 +32,6 @@ If you see "port in use" error, use `lsof -i :<PORT>` to find the process using 
 
 ### Windows
 
-The dev container using Docker should mostly work on Windows, but we will add more tips here as we gather more data from Windows setups.
-
 `scripts/setup.sh` requires `zsh` and Homebrew, so on Windows you should run the setup inside WSL2 with Docker Desktop's WSL2 backend enabled.
+
+We will add more tips here as we gather more data from Windows setups.
