@@ -22,7 +22,10 @@ with the codebase name. You would also want to exclude `*.md` files to prevent l
 3. Install recommended extensions. You can view them by opening the command palette and 
    run the command `Extensions: Show Recommended Extensions`.
 
-4. Visit the README files in the corresponding folder to start developing!
+4. Start developing!
+   ```sh
+   bun run dev
+   ```
 
 ## Troubleshooting
 
