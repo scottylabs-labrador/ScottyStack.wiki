@@ -8,28 +8,23 @@ You would want to rename all instances of "ScottyStack" to your preferred projec
 name. Using the "Match Case" option provides granular control: replace `ScottyStack` with the public‑facing project name and `scottystack` 
 with the codebase name. You would also want to exclude `*.md` files to prevent links within them from breaking.
 
-## Dev Container Setup Guide
+## Setup Guide
 
-**Prerequisites**: [Docker](https://docs.docker.com/get-docker/) and [Dev Containers Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers).
+**Prerequisites**: [Homebrew](https://brew.sh/) and [Docker](https://www.docker.com/)
 
-1. Clone and open the repository locally in VS Code (or any other IDE that supports Dev Containers).
+1. Clone and open the repository locally.
 
-2. Click on the `Reopen in Container` button that pops up in the bottom left corner of the VS Code window.
+2. Run the setup script from the repository root:
+   ```sh
+   zsh ./scripts/setup.sh
+   ``
 
-   - Or open the command palette and run the command `Dev Containers: Reopen in Container`.
-
-3. Wait for the container to start. It may take a few minutes to install dependencies and run post create script.
-
-4. Install recommended extensions. You can view them by opening the command palette and 
+3. Install recommended extensions. You can view them by opening the command palette and 
    run the command `Extensions: Show Recommended Extensions`.
 
-5. Visit the README files in the corresponding folder to start developing!
+4. Visit the README files in the corresponding folder to start developing!
 
 ## Troubleshooting
-
-### Dev Container Installation Issues
-
-Check if the Docker Desktop version is up to date.
 
 ### Port in Use Error
 
@@ -39,23 +34,4 @@ If you see "port in use" error, use `lsof -i :<PORT>` to find the process using 
 
 The dev container using Docker should mostly work on Windows, but we will add more tips here as we gather more data from Windows setups.
 
-### Post Create Script Failure
-
-If the post create command in dev container fails, you can manually run the post create script in the container by running the following command in the root directory:
-
-```zsh
-./.devcontainer/post-create.sh
-```
-
-## Script Setup Guide
-
-**Prerequisites**: [Docker](https://docs.docker.com/get-docker/) and [Homebrew](https://brew.sh/).
-
-Replace step 4 and 5 in Dev Container Setup with:
-
-1. `docker compose -f .devcontainer/docker-compose.yml up -d`
-
-   - Environment variables such as DATABASE_URL needs to be changed. 
-     - E.g. `DATABASE_URL="postgresql://postgres:donotuseinprod@localhost:5432/scottystack"`
-
-2. Run `.devcontainer/post-create.sh`
+`scripts/setup.sh` requires `zsh` and Homebrew, so on Windows you should run the setup inside WSL2 with Docker Desktop's WSL2 backend enabled.
