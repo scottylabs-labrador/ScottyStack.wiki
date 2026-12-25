@@ -20,4 +20,4 @@
 
 [Drizzle ORM](https://orm.drizzle.team/)
 
-Visit https://github.com/scottylabs/scottystack/blob/main/packages/db/package.json to see the various DB commands
+See https://github.com/scottylabs/scottystack/blob/main/packages/db/package.json for the various DB commands.
