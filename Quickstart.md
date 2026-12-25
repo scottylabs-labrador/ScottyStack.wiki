@@ -17,7 +17,7 @@ with the codebase name. You would also want to exclude `*.md` files to prevent l
 2. Run the setup script from the repository root:
    ```sh
    zsh ./scripts/setup.sh
-   ``
+   ```
 
 3. Install recommended extensions. You can view them by opening the command palette and 
    run the command `Extensions: Show Recommended Extensions`.
