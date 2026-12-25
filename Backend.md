@@ -20,8 +20,4 @@
 
 [Drizzle ORM](https://orm.drizzle.team/)
 
-### Rationale
-
-[Prisma](https://www.prisma.io/) is also a good choice. In fact, [CMU Maps](https://github.com/ScottyLabs/cmumaps/tree/main/apps/server/prisma) still uses it. 
-However, we prefer Drizzle because it is simple and very similar to SQL (which is good for you). 
-By the way, if you insist on using Prisma, remember to copy over their binary engine in your [Dockerfile](https://github.com/ScottyLabs/cmumaps/blob/main/apps/server/Dockerfile#L42)...
+Visit [https://github.com/scottylabs/scottystack/blob/main/packages/db/package.json] to see the various DB commands
