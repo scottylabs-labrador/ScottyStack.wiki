@@ -6,7 +6,7 @@ _The `demo` branch includes more example code used by https://stack.scottylabs.o
 
 You would want to rename all instances of "ScottyStack" to your preferred project 
 name. Using the "Match Case" option provides granular control: replace `ScottyStack` with the public‑facing project name and `scottystack` 
-with the codebase name. You would also want to exclude `*.md` files to prevent links within them from breaking.
+with the codebase name. You would also want to exclude `*.md` files to prevent links with them from breaking.
 
 ## Setup Guide
 
